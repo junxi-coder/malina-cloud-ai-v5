@@ -1,0 +1,8 @@
+{
+  "name": "Malina Cloud AI",
+  "forwardPorts": [
+    8000,
+    11434
+  ],
+  "postStartCommand": "docker compose up -d --build && docker compose up -d --force-recreate ollama-pull"
+}
